@@ -21,7 +21,7 @@ Post URLs are in `POSTS.json`, their texts in `post-texts.txt`.
 mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-`main.ts` (Node 22, standard library only) copies `POSTS.json` from the repository root to the output directory and exits 0.
+`main.ts` (Node 22, standard library only) validates `POSTS.json` (exactly 4 distinct @0xJoppy status URLs, in chronological order), copies it from the repository root to the output directory, prints how many URLs it wrote, and exits 0.
 
 ---
 
